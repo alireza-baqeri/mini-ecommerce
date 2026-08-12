@@ -1,5 +1,6 @@
 import { useEffect, useReducer, useState } from "react";
 import { Navigate, Route, Routes } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import Header from "./components/layout/Header";
 import ProtectedRoute from "./components/auth/ProtectedRoute";
 import Toast from "./components/ui/Toast";
@@ -201,6 +202,7 @@ function App() {
       </main>
 
       <Toast toast={toast} onClose={() => setToast(null)} />
+      <Analytics />
     </div>
   );
 }
