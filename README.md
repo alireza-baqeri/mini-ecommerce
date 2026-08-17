@@ -4,6 +4,8 @@ MiniStore is a responsive React single-page e-commerce application.
 It is designed as a portfolio-ready frontend project with clean structure,
 scalable state management, and practical product flows.
 
+*Live Demo : https://mini-ecommerce-mauve.vercel.app/
+
 ## Highlights
 
 - Product listing from FakeStoreAPI
